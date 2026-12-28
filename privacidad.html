@@ -20,10 +20,10 @@
 <body>
 <main>
 <h1>Política de privacidad de GNest</h1>
-<p class="fecha">Última actualización: 22 de diciembre de 2026</p>
+<p class="fecha">Última actualización: 28 de diciembre de 2026</p>
 
 <p>GNest es una app para organizar las finanzas personales y del hogar: ingresos, gastos, cuentas, deudas, ahorros,
-despensa, vehículos, mascotas y eventos. Aquí te contamos qué información usa, dónde se guarda y cómo la controlas.</p>
+despensa, vehículos, mascotas, agenda, eventos y clases. Aquí te contamos qué información usa, dónde se guarda y cómo la controlas.</p>
 
 <p><strong>Responsable:</strong> Néstor Martínez Ramos, desarrollador de NesDM.<br>
 <strong>Dirección:</strong> Cra. 23 # 29A-76, Cartagena, Bolívar, Colombia.<br>
@@ -34,8 +34,9 @@ despensa, vehículos, mascotas y eventos. Aquí te contamos qué información us
 <ul>
   <li><strong>Tus datos viven en tu celular.</strong> GNest no tiene servidores: NesDM no recibe, no ve, no guarda,
       no vende ni comparte tu información.</li>
-  <li><strong>La copia en Google Drive es opcional</strong> y queda en <strong>tu</strong> cuenta de Google, en una
-      carpeta privada que solo GNest puede leer. NesDM no tiene acceso a ella.</li>
+  <li><strong>La copia en Google Drive es opcional</strong> y queda en <strong>tu</strong> cuenta de Google, en la
+      carpeta privada de las apps NesDM. La comparten las apps NesDM que uses, y cada una solo usa sus propias copias.
+      NesDM no tiene acceso a ella.</li>
   <li><strong>Sin anuncios, sin rastreadores, sin analítica.</strong></li>
   <li>Puedes <strong>borrar todo</strong> cuando quieras.</li>
 </ul>
@@ -44,21 +45,31 @@ despensa, vehículos, mascotas y eventos. Aquí te contamos qué información us
 <h2>1. Qué guarda GNest en tu celular</h2>
 <p>Solo lo que tú escribes o eliges dentro de la app:</p>
 <ul>
-  <li><strong>Tu perfil:</strong> tu nombre (para saludarte) y tus preferencias (módulos, colores, avisos).</li>
+  <li><strong>Tu perfil:</strong> tu nombre (para saludarte) y tus preferencias (módulos, categorías, avisos y las
+      apariencias que crees).</li>
   <li><strong>Tu información financiera:</strong> ingresos, gastos, cuentas, tarjetas, préstamos, deudas, cobros,
       ahorros y metas, con montos, fechas, categorías y notas. GNest <strong>no se conecta a tu banco</strong> ni
       mueve dinero.</li>
-  <li><strong>Contactos que tú agregas</strong> (quien te debe, clientes, talleres, veterinarios). GNest no lee tu
-      agenda: abres el selector de contactos de Android (o un archivo .vcf que tú eliges) y solo entra lo que
+  <li><strong>Contactos que tú agregas</strong> (quien te debe, clientes, talleres, veterinarios, alumnos y sus
+      familias): nombre, teléfono, correo y lo que quieras anotar. GNest no lee los contactos de tu celular: abres el selector de contactos de Android (o un archivo .vcf que tú eliges) y solo entra lo que
       escoges.</li>
   <li><strong>Hogar:</strong> productos y precios de la despensa; tanqueos, kilometraje y documentos de tus
       vehículos; medicamentos, vacunas y cuidados de tus mascotas; eventos, clientes, lugares y horarios.</li>
-  <li><strong>Fotos que tú tomas o eliges</strong> (por ejemplo, una factura), guardadas junto al gasto.</li>
+  <li><strong>Agenda y notas:</strong> tus tareas, recordatorios, listas y notas, y las personas que pongas en ellas.</li>
+  <li><strong>Clases (si das clases y enciendes ese módulo):</strong> tus alumnos, que a veces son menores de edad, y sus
+      familias o quien paga; cursos, horarios, lugares y enlaces de clase; asistencia, temas, avances y notas de cada
+      clase; planes, cobros y pagos; y los mensajes que preparas para ellos. Lo que marcas como <strong>nota privada</strong>
+      nunca sale en un mensaje, un PDF ni un aviso. Mira también el punto 8.</li>
+  <li><strong>Fotos que tú tomas o eliges</strong> (por ejemplo, una factura o un documento del vehículo),
+      guardadas dentro de la app.</li>
   <li><strong>Historial de avisos</strong> de los últimos 60 días (lo más viejo se borra solo).</li>
+  <li><strong>Papelera:</strong> lo que borras de la Agenda se puede recuperar durante 30 días.</li>
+  <li><strong>Dónde ibas:</strong> la pantalla que tenías abierta y lo que estabas escribiendo, para que no lo pierdas si
+      Android cierra la app.</li>
   <li><strong>Seguridad:</strong> tu PIN y tu código de recuperación se guardan cifrados y solo como huella
       (<em>hash</em>), nunca como texto. La huella o el rostro los maneja Android: GNest nunca los recibe.</li>
-  <li><strong>Cuenta de Google (opcional):</strong> si la conectas, GNest guarda en tu celular el correo de esa
-      cuenta, para mostrarte cuál conectaste.</li>
+  <li><strong>Cuenta de Google (opcional):</strong> si la conectas para la copia o para recuperar tu PIN, GNest
+      guarda en tu celular el correo de esa cuenta, para mostrarte cuál conectaste y reconocerte.</li>
 </ul>
 
 <h2>2. Para qué se usa</h2>
@@ -68,12 +79,15 @@ perfiles comerciales.</p>
 
 <h2>3. Copia de seguridad</h2>
 <ul>
-  <li><strong>En Google Drive (opcional):</strong> GNest guarda la copia en la carpeta privada de la app en tu Drive
-      (permiso <code>drive.appdata</code>). <strong>No puede ver ni tocar tus otros archivos.</strong> Viaja por
-      conexión segura (HTTPS) y se guardan las últimas 5 copias. Esa copia también se rige por la
+  <li><strong>En Google Drive (opcional):</strong> GNest guarda la copia en la carpeta privada de las apps NesDM en
+      tu Drive (permiso <code>drive.appdata</code>). La comparten las apps NesDM que uses; cada una solo marca, ve y borra
+      sus propias copias. <strong>GNest no puede ver ni tocar tus otros archivos.</strong> La copia viaja por
+      conexión segura (HTTPS), la protege tu cuenta de Google y se guardan las últimas 5. Esa copia también se rige por la
       <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</li>
-  <li><strong>En un archivo:</strong> puedes guardar la copia como archivo y enviarla a donde quieras. Ese archivo
-      <strong>no va cifrado</strong>: guárdalo en un lugar seguro.</li>
+  <li><strong>En un archivo:</strong> puedes guardar la copia como archivo y enviarla a donde quieras.
+      <strong>Siempre va cifrada con la contraseña que tú escoges</strong>; si la olvidas, nadie puede abrirla, tampoco
+      NesDM.</li>
+  <li>La copia lleva toda tu información de GNest, también la de tus contactos y alumnos.</li>
   <li>El uso que GNest hace de la información recibida de las APIs de Google cumple la
       <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los
       servicios de API de Google</a>, incluidos los requisitos de Uso Limitado.</li>
@@ -82,31 +96,41 @@ perfiles comerciales.</p>
 <h2>4. Permisos y por qué</h2>
 <p>GNest te explica cada permiso antes de pedirlo, y solo cuando usas la función:</p>
 <ul>
-  <li><strong>Notificaciones:</strong> para los avisos (vencimientos, dosis, pagos y cobros, despensa, eventos,
-      copia). Los apagas por módulo o del todo.</li>
+  <li><strong>Notificaciones:</strong> para los avisos (vencimientos, dosis, pagos y cobros, despensa, agenda, eventos,
+      clases, copia). Los apagas por módulo o del todo. Según los ajustes de tu celular, un aviso puede verse con la
+      pantalla bloqueada.</li>
   <li><strong>Alarmas y recordatorios:</strong> para que un aviso, como una dosis, suene a la hora exacta.</li>
   <li><strong>Iniciar al reiniciar el celular:</strong> para no perder los avisos programados.</li>
   <li><strong>Huella o rostro:</strong> solo si activas ese desbloqueo.</li>
   <li><strong>Internet:</strong> solo para la copia en Google Drive y la conexión con Google.</li>
 </ul>
 <p>Las fotos y los contactos se eligen con las ventanas de Android, sin dar permiso de acceso general.</p>
+<p><strong>Widgets:</strong> si pones uno en la pantalla de inicio del celular, lo que muestra se ve sin abrir GNest ni
+escribir tu PIN. Tú escoges si los pones y cuáles.</p>
 
 <h2>5. Con quién se comparte</h2>
 <p><strong>Con nadie.</strong> Solo intervienen los que tú eliges: Google, si activas la copia en Drive, y las apps a
-las que tú decides enviar algo (por ejemplo, al compartir un archivo de copia o abrir WhatsApp para recordar un
-cobro).</p>
+las que tú decides enviar algo (por ejemplo, al compartir un archivo de copia o un PDF, abrir WhatsApp para recordar un
+cobro o una clase, o escribirnos desde Ayuda). GNest prepara el mensaje y <strong>tú lo revisas y lo envías</strong>. El correo
+de "Escríbenos" solo lleva la versión de la app y el modelo del celular, a la vista: los puedes borrar.</p>
 <p><strong>Otras apps NesDM de tu celular:</strong> si tienes otras apps NesDM en el mismo celular, GNest puede pasarles
-tus eventos y contactos (nunca tu plata), solo si tú lo enciendes en Ajustes → Apps NesDM conectadas. Esos datos no
-salen de tu celular.</p>
+tus eventos (fecha, hora, servicio, cliente, lugar y notas) y tus contactos (nombre, teléfono, correo y etiquetas; también
+los de alumnos y familias). <strong>Nunca tu plata.</strong> Empieza apagado: solo pasa lo que tú enciendas, app por app, en
+Ajustes → Apps conectadas, y lo apagas cuando quieras. Esos datos no salen de tu celular.</p>
 
 <h2>6. Cuánto tiempo se guarda y cómo borrarla</h2>
 <ul>
   <li>Tu información se queda en tu celular hasta que tú la borres.</li>
+  <li>Cuando borras algo suelto (un gasto, un contacto, un alumno), deja de verse y de usarse en la app, pero puede quedar
+      un registro oculto en tu celular y en las copias que ya hiciste. Para borrarlo del todo usa la opción de abajo.</li>
   <li><strong>Ajustes → Borrar todos mis datos</strong> borra la información del celular, tu PIN y las copias de GNest
-      en tu Google Drive.</li>
-  <li><strong>Desinstalar GNest</strong> borra la información del celular.</li>
-  <li>Las copias en Drive también se borran desde Google Drive → Configuración → Administrar aplicaciones → GNest →
-      Borrar datos ocultos de la aplicación.</li>
+      en tu Google Drive. Es la forma de borrar <strong>solo lo de GNest</strong>: las copias de otras apps NesDM no se
+      tocan. Si las de Drive no se pueden borrar (por ejemplo, sin internet), la app te avisa.</li>
+  <li><strong>Desinstalar GNest</strong> borra la información del celular, pero no las copias de Drive ni los archivos que
+      hayas guardado o enviado.</li>
+  <li><strong>Cuidado:</strong> en Google Drive → Configuración → Administrar aplicaciones, la opción <strong>Borrar datos
+      ocultos de la aplicación</strong> (en NesDM o GNest) borra las copias de <strong>todas</strong> las apps NesDM, no solo
+      las de GNest.</li>
 </ul>
 <p>Como NesDM no tiene tu información, no hay nada que pedirnos que borremos. Si tienes dudas, escríbenos.</p>
 
@@ -117,10 +141,15 @@ recuperación en un lugar seguro.</p>
 
 <h2>8. Menores de edad</h2>
 <p>GNest es para personas <strong>mayores de 18 años</strong>. No está dirigida a niños.</p>
+<p>Si das clases, puedes anotar datos de alumnos menores de edad. Esos datos los escribes tú, quedan en tu celular y en
+tus copias, y NesDM no los recibe. Como profesor, tú respondes por ellos: anota solo lo necesario, pide antes el permiso
+de su mamá, papá o acudiente, y corrígelos o bórralos si te lo piden.</p>
 
 <h2>9. Tus derechos (Ley 1581 de 2012, Colombia)</h2>
 <p>Puedes conocer, actualizar, corregir y borrar tu información, y retirar tu autorización. Como está en tu celular,
-lo haces directo desde la app. Para consultas o reclamos escribe a <a href="mailto:nesdm.dev@gmail.com">nesdm.dev@gmail.com</a>: respondemos
+lo haces directo desde la app. Si alguien
+tiene tus datos en su GNest (por ejemplo, tu profesor), pídeselo a esa persona: NesDM no los tiene. Para consultas o
+reclamos escribe a <a href="mailto:nesdm.dev@gmail.com">nesdm.dev@gmail.com</a>: respondemos
 consultas en máximo 10 días hábiles y reclamos en máximo 15 días hábiles. También puedes acudir a la
 Superintendencia de Industria y Comercio (SIC).</p>
 
